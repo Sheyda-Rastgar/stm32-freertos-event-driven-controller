@@ -1,0 +1,33 @@
+# Build output
+build/
+Debug/
+Release/
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Binary artifacts
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.obj
+*.a
+*.d
+*.su
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Editor temp files
+*.swp
+*.swo
+
